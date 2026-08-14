@@ -1,0 +1,8 @@
+# dsh-task-planner bundle patch: registers the plan_task / task_memory tools.
+- insert:
+    - id: dsh-task-planner
+      name: dsh-task-planner
+      # Optional: point at your capability catalog (e.g. an awesome list markdown)
+      # config:
+      #   lessonsDir: /path/to/your/lessons
+      #   capabilityFile: /path/to/capability-map.md

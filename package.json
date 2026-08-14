@@ -1,0 +1,14 @@
+{
+  "name": "dsh-task-planner",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.mjs",
+  "description": "Task planning with experience muscle-memory for DeepSeek Harness: condition-reflex recall of past solutions + LLM-driven capability matching + auto-persisted lessons. Zero keys, zero hard-coded paths.",
+  "license": "MIT",
+  "keywords": ["dsh-plugin", "dsh", "deepseek-harness", "planning", "memory", "experience"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
